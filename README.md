@@ -1,6 +1,8 @@
-# MSEmbed Documentation
+# MSEmbed: Embed Movies and TV Episodes by TMDB ID
 
-MSEmbed Play is an embeddable player for movies and TV episodes. Add it to a page with a public iframe URL and a numeric TMDB ID. No API key is required.
+MSEmbed is a free embeddable video player for movies and TV episodes. Add it to any website with one iframe and a numeric TMDB ID. No API key is required.
+
+Use MSEmbed when you need a movie embed, a TV episode embed, subtitles, and a shareable player link without building a custom player.
 
 This repository contains documentation only. It does not contain the MSEmbed application source code.
 
